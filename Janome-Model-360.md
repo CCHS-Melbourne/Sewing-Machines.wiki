@@ -3,7 +3,8 @@
 
 ## History
 Added to CCHS space August 2022. It was missing a power supply/pedal but we managed to source one.
-Probably from 1970/80's
+
+Circa 1970/80's
 
 Status: Working
 
