@@ -5,6 +5,7 @@ We have 3 sewing machines at the space
 ***
 
 ### Janome Model 360
+![Go to page](https://github.com/CCHS-Melbourne/Sewing-Machines/wiki#janome-model-360)
 
 Status: Working
 
