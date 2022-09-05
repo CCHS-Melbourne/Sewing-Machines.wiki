@@ -16,9 +16,5 @@ Status: Working
 
 ***
 
-### Janome ???
-A project machine looking for a champion.
-
-The case is falling apart. It was suggested to make a new case using acrylic & led's to showoff the machines workings
 
 
