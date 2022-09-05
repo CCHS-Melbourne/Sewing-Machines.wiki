@@ -1,1 +1,0 @@
-![Brother Star 140e](https://github.com/CCHS-Melbourne/Sewing-Machines/blob/main/Brother%20140e.JPG)
