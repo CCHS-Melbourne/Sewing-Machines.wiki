@@ -14,6 +14,10 @@ Status: Working
 
 ### Brother Star 140e
 
+Use index on right to jump to page
+
+Status: Working for straight stitching
+
 ***
 
 
