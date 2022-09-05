@@ -1,6 +1,6 @@
 Welcome to the Sewing-Machines wiki!
 
-We have 3 sewing machines at the space
+We have 2 sewing machines at the space
 
 ***
 
