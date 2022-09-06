@@ -20,6 +20,7 @@ You will need to bring your own thread if you want a specific colour.
 
 ## Link to manual pdf
 [Brother 140e Manual](https://github.com/CCHS-Melbourne/Sewing-Machines/blob/main/Brother%20star110130eom01enes.pdf)
+There is a paper version of the manual attached to the case
 
 ## How to thread the machine
 ## How to wind the bobbin
