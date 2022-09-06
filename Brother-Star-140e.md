@@ -4,15 +4,13 @@ This machine has the capabilty of doing fancy stitches but that feature is not w
 
 Using normal straight stitching works fine.
 
-This machine works without a pedal and has a button on the front.
 
 
-
-History
+## # History
 Added to CCHS space August 2022. It was missing a power supply/pedal but we managed to source one.
 The pedal doesnt work but this machine has hand controls (button on front)
 
-Circa unknown
+Circa: unknown
 
 Status: Working
 
@@ -20,9 +18,9 @@ Condition: Excellent
 
 You will need to bring your own thread if you want a specific colour.
 
-Link to manual pdf
+## Link to manual pdf
 ![Brother 140e Manual](https://github.com/CCHS-Melbourne/Sewing-Machines/blob/main/Brother%20star110130eom01enes.pdf)
 
-How to thread the machine
-How to wind the bobbin
-Best Settings
+## How to thread the machine
+## How to wind the bobbin
+## Best Settings
