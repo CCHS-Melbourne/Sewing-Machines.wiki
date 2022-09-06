@@ -15,6 +15,8 @@ You will need to bring your own thread if you want a specific colour.
 ## Link to manual pdf
 [Janome Model 360 manual](https://github.com/CCHS-Melbourne/Sewing-Machines/blob/main/Janome%20360-361_EnSP_manual.pdf)
 
+There is a paper version attched to the case
+
 ## How to thread the machine
 
 ## How to wind the bobbin
