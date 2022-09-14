@@ -29,3 +29,12 @@ see page 26 - 28
 ## How to wind the bobbin
 see page 22
 
+## Machine needs help
+
+This machine has a plug for a foot pedal but when you plug it and depress the pedal, nothing happens.
+The Stitch selector does not work.
+It is possible that there is an issue inside on this side of the machine.
+Looking for someone to take it apart and investigate without losing the current functionality.
+Is this a project for you? Reach out to me on Discord kerrin_a
+
+
