@@ -4,6 +4,7 @@ This machine has the capabilty of doing fancy stitches but that feature is not w
 
 Using normal straight stitching works fine.
 
+Update:- Jan 2023 - William pulled apart the machine to see if he could get the pedal working and fix the stitch selector. The stitch selector now turns but it is one position off. After cleaning the contacts the pedal is still not working.
 
 
 ## History
